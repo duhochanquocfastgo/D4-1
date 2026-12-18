@@ -50,37 +50,6 @@
         }
       }
     </style>
-    <script>
-      const SCRIPT_URL =
-        "https://script.google.com/macros/s/AKfycby7CgzgN0-_q8ui6SY9Yb4tiE4rY0qjI7_R4NFDl4FTddSE1LisTS0y0w3fSkCzNxeD/exec";
-
-      document
-        .querySelector("form")
-        .addEventListener("submit", async function (e) {
-          e.preventDefault();
-          const form = e.target;
-          const payload = {
-            name: form.querySelector('[name="contactName"]')?.value || "",
-            phone: form.querySelector('[name="phone"]')?.value || "",
-            company: form.querySelector('[name="orgName"]')?.value || "",
-            package: form.querySelector('[name="packageChoice"]')?.value || "",
-            note: form.querySelector('[name="note"]')?.value || "",
-          };
-
-          try {
-            await fetch(SCRIPT_URL, {
-              method: "POST",
-              mode: "no-cors",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify(payload),
-            });
-            alert("Đăng ký thành công! Fastgo sẽ liên hệ sớm nhất.");
-            form.reset();
-          } catch (err) {
-            alert("Có lỗi xảy ra, vui lòng thử lại.");
-          }
-        });
-    </script>
   </head>
   <body
     class="bg-surface text-slate-800 font-sans antialiased selection:bg-amber-500 selection:text-white"
@@ -1622,4 +1591,35 @@
       document.getElementById("yearNow").textContent = new Date().getFullYear();
     </script>
   </body>
+  <script>
+    const SCRIPT_URL =
+      "https://script.google.com/macros/s/AKfycby7CgzgN0-_q8ui6SY9Yb4tiE4rY0qjI7_R4NFDl4FTddSE1LisTS0y0w3fSkCzNxeD/exec";
+
+    document
+      .querySelector("form")
+      .addEventListener("submit", async function (e) {
+        e.preventDefault();
+        const form = e.target;
+        const payload = {
+          name: form.querySelector('[name="contactName"]')?.value || "",
+          phone: form.querySelector('[name="phone"]')?.value || "",
+          company: form.querySelector('[name="orgName"]')?.value || "",
+          package: form.querySelector('[name="packageChoice"]')?.value || "",
+          note: form.querySelector('[name="note"]')?.value || "",
+        };
+
+        try {
+          await fetch(SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+          });
+          alert("Đăng ký thành công! Fastgo sẽ liên hệ sớm nhất.");
+          form.reset();
+        } catch (err) {
+          alert("Có lỗi xảy ra, vui lòng thử lại.");
+        }
+      });
+  </script>
 </html>
