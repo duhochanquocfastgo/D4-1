@@ -52,7 +52,7 @@
     </style>
     <script>
       const SCRIPT_URL =
-        "https://script.google.com/macros/s/AKfycbxfRQ2NgQm0C3JSGclV9h0iDxU1mUuajEldkWg7bnI8Ot60RACimDu4avJ4M_C4YeJD/exec";
+        "https://script.google.com/macros/s/AKfycby7CgzgN0-_q8ui6SY9Yb4tiE4rY0qjI7_R4NFDl4FTddSE1LisTS0y0w3fSkCzNxeD/exec";
 
       document
         .querySelector("form")
@@ -1604,20 +1604,20 @@
         });
       });
 
-      // Partner form confirmation
-      const partnerForm = document.getElementById("partnerForm");
-      const formSuccess = document.getElementById("formSuccess");
-      const formSuccessText = document.getElementById("formSuccessText");
+      // // Partner form confirmation
+      // const partnerForm = document.getElementById("partnerForm");
+      // const formSuccess = document.getElementById("formSuccess");
+      // const formSuccessText = document.getElementById("formSuccessText");
 
-      partnerForm.addEventListener("submit", (e) => {
-        e.preventDefault();
-        const org = document.getElementById("orgName").value.trim();
-        const person = document.getElementById("contactName").value.trim();
-        const pkg = document.getElementById("packageChoice").value;
-        formSuccessText.textContent = `Cảm ơn ${person} (${org}) đã quan tâm ${pkg}. Fastgo sẽ liên hệ gửi bộ hợp đồng & tư vấn sớm nhất.`;
-        formSuccess.classList.remove("hidden");
-        partnerForm.reset();
-      });
+      // partnerForm.addEventListener("submit", (e) => {
+      //   e.preventDefault();
+      //   const org = document.getElementById("orgName").value.trim();
+      //   const person = document.getElementById("contactName").value.trim();
+      //   const pkg = document.getElementById("packageChoice").value;
+      //   formSuccessText.textContent = `Cảm ơn ${person} (${org}) đã quan tâm ${pkg}. Fastgo sẽ liên hệ gửi bộ hợp đồng & tư vấn sớm nhất.`;
+      //   formSuccess.classList.remove("hidden");
+      //   partnerForm.reset();
+      // });
 
       document.getElementById("yearNow").textContent = new Date().getFullYear();
     </script>
