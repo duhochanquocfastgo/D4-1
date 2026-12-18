@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fastgo — Bản Đề Xuất Hợp Tác Tuyển Sinh D4-1 Đại Học Daeduk</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            navy: '#0F294A',
+            royal: '#1D4ED8',
+            amber600: '#D97706',
+            amber500: '#F59E0B',
+            surface: '#F8FAFC',
+          },
+        },
+      },
+    };
+
+    
+  </script>
+  <style>
+    /* Subtle glass & print polish */
+    .glass-nav {
+      background: rgba(15, 41, 74, 0.94);
+      backdrop-filter: blur(12px);
+    }
+    .accordion-content {
+      transition: max-height 0.3s ease, opacity 0.3s ease;
+    }
+    @media print {
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-slate-800 font-sans antialiased selection:bg-amber-500 selection:text-white">
+
+  <!-- Sticky B2B Navigation Bar -->
+  <header class="sticky top-0 z-50 glass-nav border-b border-white/10 text-white no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20 gap-4">
+        <a href="#tong-quan" class="flex items-center gap-3 shrink-0 rounded-lg focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500 to-amber-600 flex items-center justify-center text-navy font-extrabold text-lg shadow-md">
+            FG
+          </div>
+          <div class="leading-tight">
+            <div class="font-extrabold tracking-tight text-base sm:text-lg">FASTGO</div>
+            <div class="text-[11px] text-amber-300 font-medium tracking-wide">Đối Tác D4-1 Daeduk</div>
+          </div>
+        </a>
+
+        <nav class="hidden xl:flex items-center gap-1 text-sm font-medium">
+          <a href="#tong-quan" class="px-3 py-2 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 transition">Tổng quan</a>
+          <a href="#chuong-trinh" class="px-3 py-2 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 transition">Chương trình &amp; Lộ trình</a>
+          <a href="#chi-phi" class="px-3 py-2 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 transition">Chi phí</a>
+          <a href="#hoa-hong" class="px-3 py-2 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 transition">Hoa hồng</a>
+          <a href="#bao-ho" class="px-3 py-2 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 transition">Bảo hộ rủi ro</a>
+          <a href="#quy-trinh" class="px-3 py-2 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 transition">Quy trình</a>
+          <a href="#dang-ky" class="ml-2 px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-navy font-bold transition shadow-sm">Đăng ký hợp tác</a>
+        </nav>
+
+        <button id="mobileMenuBtn" type="button" aria-label="Mở menu" class="xl:hidden p-3 rounded-xl bg-white/10 hover:bg-white/20 text-white transition">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden xl:hidden border-t border-white/10 bg-navy px-4 py-4 space-y-1">
+      <a href="#tong-quan" class="mobile-link block px-4 py-3 rounded-xl text-slate-100 hover:bg-white/10">Tổng quan</a>
+      <a href="#chuong-trinh" class="mobile-link block px-4 py-3 rounded-xl text-slate-100 hover:bg-white/10">Chương trình &amp; Lộ trình</a>
+      <a href="#chi-phi" class="mobile-link block px-4 py-3 rounded-xl text-slate-100 hover:bg-white/10">Chi phí</a>
+      <a href="#hoa-hong" class="mobile-link block px-4 py-3 rounded-xl text-slate-100 hover:bg-white/10">Hoa hồng</a>
+      <a href="#bao-ho" class="mobile-link block px-4 py-3 rounded-xl text-slate-100 hover:bg-white/10">Bảo hộ rủi ro</a>
+      <a href="#quy-trinh" class="mobile-link block px-4 py-3 rounded-xl text-slate-100 hover:bg-white/10">Quy trình</a>
+      <a href="#dang-ky" class="mobile-link block px-4 py-3 rounded-xl bg-amber-500 text-navy font-bold text-center mt-2">Đăng ký hợp tác</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-navy via-[#133663] to-royal text-white pt-14 pb-20 lg:pt-20 lg:pb-28">
+    <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#F59E0B 1px, transparent 1px); background-size: 28px 28px;"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-amber-400/40 text-amber-300 text-xs sm:text-sm font-semibold mb-6">
+          <i class="fa-solid fa-handshake-angle"></i>
+          <span>Bản Đề Xuất Hợp Tác Tuyển Sinh Chuyên Biệt • B2B</span>
+        </div>
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15]">
+          Du Học Tiếng Liên Kết Thực Tập <span class="text-amber-400">(Visa D4-1)</span> — Đại Học Daeduk
+        </h1>
+        <p class="mt-6 text-base sm:text-xl text-slate-200 leading-relaxed max-w-3xl">
+          Mô hình hợp tác chiến lược giữa <strong>Công ty Cổ phần Du học Fastgo</strong>, <strong>Trường Đại học Daeduk (Daejeon, cách Seoul 1 giờ tàu điện)</strong> và hệ thống hơn 60 doanh nghiệp đối tác Hàn Quốc — tối ưu thu nhập đối tác, minh bạch chi phí và bảo hộ rủi ro tài chính.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <a href="#dang-ky" class="px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-navy font-bold text-sm sm:text-base shadow-lg shadow-amber-500/25 transition inline-flex items-center gap-2">
+            <span>Nhận Hợp Đồng &amp; Tư Vấn Ngay</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#hoa-hong" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm sm:text-base transition inline-flex items-center gap-2">
+            <i class="fa-solid fa-calculator text-amber-400"></i>
+            <span>Tính Nhẩm Hoa Hồng</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 4 KPI Cards -->
+      <div class="mt-12 lg:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-6">
+          <div class="flex items-center justify-between text-amber-300 text-sm font-semibold mb-2">
+            <span>Hoa hồng tối đa</span>
+            <i class="fa-solid fa-sack-dollar text-lg"></i>
+          </div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-white">66.000.000 <span class="text-base font-semibold text-amber-300">VNĐ</span></div>
+          <p class="mt-1.5 text-xs sm:text-sm text-slate-300">/ học viên (Gói Chuyên Nghiệp)</p>
+        </div>
+
+        <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-6">
+          <div class="flex items-center justify-between text-amber-300 text-sm font-semibold mb-2">
+            <span>Mạng lưới thực tập</span>
+            <i class="fa-solid fa-building-shield text-lg"></i>
+          </div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-white">60+ <span class="text-base font-semibold text-amber-300">Doanh nghiệp</span></div>
+          <p class="mt-1.5 text-xs sm:text-sm text-slate-300">Đối tác bảo trợ tại Hàn Quốc</p>
+        </div>
+
+        <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-6">
+          <div class="flex items-center justify-between text-amber-300 text-sm font-semibold mb-2">
+            <span>Lương thực tập</span>
+            <i class="fa-solid fa-briefcase text-lg"></i>
+          </div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-white">40–50 <span class="text-base font-semibold text-amber-300">triệu/tháng</span></div>
+          <p class="mt-1.5 text-xs sm:text-sm text-slate-300">Trong 3 năm học chuyên ngành</p>
+        </div>
+
+        <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-6">
+          <div class="flex items-center justify-between text-amber-300 text-sm font-semibold mb-2">
+            <span>An toàn tài chính</span>
+            <i class="fa-solid fa-shield-check text-lg"></i>
+          </div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-white">100% <span class="text-base font-semibold text-amber-300">Hoàn phí</span></div>
+          <p class="mt-1.5 text-xs sm:text-sm text-slate-300">&amp; đền bù trượt visa trực tiếp</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. Thư Ngỏ & Định Hướng Giải Pháp -->
+  <section id="tong-quan" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7 space-y-5">
+          <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-royal text-xs font-bold uppercase tracking-wider">1. Thư Ngỏ &amp; Định Hướng</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-navy leading-tight">Giải Pháp Đột Phá Cho Du Học Tiếng D4-1</h2>
+          <p class="text-slate-600 leading-relaxed text-base sm:text-lg">
+            Chương trình du học tiếng Hàn Quốc truyền thống (Visa D4-1) thường khiến học sinh Việt Nam gặp nhiều rào cản: <strong>quy trình phỏng vấn khắt khe</strong> tại Đại sứ quán/Lãnh sự quán, <strong>áp lực chứng minh tài chính lớn</strong>.
+          </p>
+          <p class="text-slate-600 leading-relaxed text-base sm:text-lg">
+            Công ty Cổ phần Du học Fastgo triển khai mô hình hợp tác chiến lược giữa <strong>Trường Đại học Daeduk</strong> (tại thành phố <strong>Daejeon</strong> — trung tâm khoa học công nghệ ví như "Thung lũng Silicon" của Hàn Quốc, chỉ cách Seoul <strong>1 giờ đi tàu điện</strong>) và hệ thống hơn 60 doanh nghiệp đối tác. Đây là lộ trình gắn liền với thực tập hưởng lương, mở đường chuyển đổi visa lao động chuyên môn <strong>E7</strong> lâu dài.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 bg-surface rounded-2xl border border-slate-200 p-6 sm:p-8 space-y-5">
+          <h3 class="text-lg font-bold text-navy flex items-center gap-2">
+            <i class="fa-solid fa-scale-balanced text-amber-600"></i>
+            <span>So Sánh Nhanh Với Hệ Tiếng Truyền Thống</span>
+          </h3>
+          <div class="space-y-3 text-sm sm:text-base">
+            <div class="p-4 rounded-xl bg-red-50/70 border border-red-100">
+              <div class="font-bold text-red-700 mb-1">Visa D4-1 truyền thống</div>
+              <p class="text-slate-600">Phỏng vấn khắt khe, áp lực chứng minh tài chính.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-emerald-50/80 border border-emerald-200">
+              <div class="font-bold text-emerald-800 mb-1">D4-1 Liên kết thực tập Fastgo × Daeduk</div>
+              <p class="text-slate-700">Xét mã code 2–3 tháng, 60+ doanh nghiệp bảo trợ, thực tập hưởng lương &amp; lộ trình E7 rõ ràng.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Điều Kiện, Lợi Thế, 5 Ngành, 4 Giai Đoạn & Lịch Nhập Học -->
+  <section id="chuong-trinh" class="py-16 lg:py-24 bg-surface border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      <div class="max-w-3xl">
+        <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider">2. Chi Tiết Chương Trình</span>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-navy">Điều Kiện Tuyển Sinh, Lợi Thế &amp; 5 Nhóm Ngành Mũi Nhọn</h2>
+      </div>
+
+      <!-- Điều kiện & Lợi thế -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+          <h3 class="text-xl font-bold text-navy mb-5 flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-xl bg-navy text-amber-400 flex items-center justify-center"><i class="fa-solid fa-clipboard-check"></i></span>
+            <span>Điều Kiện Tuyển Sinh</span>
+          </h3>
+          <ul class="space-y-3.5 text-slate-700 text-sm sm:text-base">
+            <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-royal mt-1"></i><span><strong>Độ tuổi:</strong> Dưới 24 tuổi (chính sách đền bù trượt visa áp dụng cho học sinh <strong>dưới 22 tuổi</strong>).</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-royal mt-1"></i><span><strong>Trình độ học vấn:</strong> Đã tốt nghiệp THPT.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-royal mt-1"></i><span><strong>Điểm học bạ (GPA):</strong> Đạt từ <strong>6.5 trở lên</strong> trong 3 năm cấp 3.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-royal mt-1"></i><span><strong>Số buổi nghỉ học:</strong> Tối đa <strong>không quá 10 buổi</strong> trong suốt 3 năm THPT.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-royal mt-1"></i><span><strong>Gap Year:</strong> Không quá <strong>03 năm</strong> kể từ khi tốt nghiệp.</span></li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-royal mt-1"></i><span><strong>Chứng chỉ ngoại ngữ:</strong> <strong>Không bắt buộc</strong> có chứng chỉ tiếng Hàn ban đầu.</span></li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold text-navy mb-5 flex items-center gap-2.5">
+              <span class="w-9 h-9 rounded-xl bg-amber-500 text-navy flex items-center justify-center"><i class="fa-solid fa-bolt"></i></span>
+              <span>Lợi Thế Vượt Trội</span>
+            </h3>
+            <div class="space-y-4">
+              <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="font-bold text-navy">Không phân biệt vùng miền</div>
+                <p class="text-sm text-slate-600 mt-1">Tiếp nhận hồ sơ học sinh trên toàn quốc.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="font-bold text-navy">Thời gian ra visa nhanh (2 – 3 tháng)</div>
+                <p class="text-sm text-slate-600 mt-1">Xét duyệt cấp mã code visa tại Cục Quản lý xuất nhập cảnh Hàn Quốc.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="font-bold text-navy">Được doanh nghiệp bảo trợ thực tập</div>
+                <p class="text-sm text-slate-600 mt-1">Sắp xếp thực tập đúng chuyên ngành tại hệ thống 60+ doanh nghiệp đối tác.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Nhóm ngành mũi nhọn -->
+      <div>
+        <h3 class="text-xl sm:text-2xl font-bold text-navy mb-5">5 Nhóm Ngành Đào Tạo Mũi Nhọn</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 hover:border-royal transition shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-royal flex items-center justify-center mb-3"><i class="fa-solid fa-car"></i></div>
+            <div class="font-bold text-navy">Công nghệ ô tô</div>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 hover:border-royal transition shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-royal flex items-center justify-center mb-3"><i class="fa-solid fa-bolt"></i></div>
+            <div class="font-bold text-navy">Kỹ thuật Điện, Điện tử</div>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 hover:border-royal transition shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-royal flex items-center justify-center mb-3"><i class="fa-solid fa-network-wired"></i></div>
+            <div class="font-bold text-navy">Công nghệ thông minh</div>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 hover:border-royal transition shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-3"><i class="fa-solid fa-microchip"></i></div>
+            <div class="font-bold text-navy">Bán dẫn, AI và Phần mềm</div>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 hover:border-royal transition shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-blue-50 text-royal flex items-center justify-center mb-3"><i class="fa-solid fa-heart-pulse"></i></div>
+            <div class="font-bold text-navy">Điều dưỡng, Chăm sóc sức khỏe</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lộ trình 4 giai đoạn -->
+      <div>
+        <h3 class="text-xl sm:text-2xl font-bold text-navy mb-5">Lộ Trình 4 Giai Đoạn Đào Tạo &amp; Thực Tập Hưởng Lương</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
+          <div class="bg-white rounded-2xl border-t-4 border-navy p-6 shadow-sm">
+            <div class="text-xs font-extrabold text-amber-600 uppercase">Giai đoạn 1 • 6 tháng đầu</div>
+            <h4 class="mt-1 text-lg font-bold text-navy">Học Tiếng Hàn</h4>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Nhập cảnh Hàn Quốc, học tiếng Hàn cơ bản tại Viện Ngôn ngữ Đại học Daeduk và làm quen môi trường sống.</p>
+          </div>
+          <div class="bg-white rounded-2xl border-t-4 border-royal p-6 shadow-sm">
+            <div class="text-xs font-extrabold text-amber-600 uppercase">Giai đoạn 2 • Tháng 7 – 8</div>
+            <h4 class="mt-1 text-lg font-bold text-navy">Chuyển Tiếp D2-1</h4>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Đạt TOPIK 1 &amp; chuyên cần để chuyển sang D2-1. Doanh nghiệp cử chuyên gia đào tạo thực hành ~2 tháng.</p>
+          </div>
+          <div class="bg-white rounded-2xl border-t-4 border-amber-500 p-6 shadow-sm">
+            <div class="text-xs font-extrabold text-amber-600 uppercase">Giai đoạn 3 • 3 năm tiếp theo</div>
+            <h4 class="mt-1 text-lg font-bold text-navy">Thực Tập 40–50 Tr/Tháng</h4>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Thực tập hưởng lương tại doanh nghiệp (40–50 triệu VNĐ/tháng), được nhà trường ghi nhận tín chỉ chính thức.</p>
+          </div>
+          <div class="bg-white rounded-2xl border-t-4 border-emerald-600 p-6 shadow-sm">
+            <div class="text-xs font-extrabold text-amber-600 uppercase">Giai đoạn 4 • Tốt nghiệp</div>
+            <h4 class="mt-1 text-lg font-bold text-navy">Visa D10 → E7</h4>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Nhận bằng chính quy, hỗ trợ chuyển đổi sang visa D10 (tìm việc) và visa E7 (lao động chuyên môn) định cư.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lịch tuyển sinh 4 kỳ -->
+      <div>
+        <h3 class="text-xl sm:text-2xl font-bold text-navy mb-5">Lịch Tuyển Sinh &amp; 4 Kỳ Nhập Học</h3>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 text-center shadow-sm">
+            <div class="text-sm font-bold text-royal">Kỳ Tháng 3</div>
+            <div class="mt-2 text-xl font-extrabold text-navy">Hạn 15/01</div>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 text-center shadow-sm">
+            <div class="text-sm font-bold text-royal">Kỳ Tháng 6</div>
+            <div class="mt-2 text-xl font-extrabold text-navy">Hạn 15/04</div>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 text-center shadow-sm">
+            <div class="text-sm font-bold text-royal">Kỳ Tháng 9</div>
+            <div class="mt-2 text-xl font-extrabold text-navy">Hạn 15/07</div>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 text-center shadow-sm">
+            <div class="text-sm font-bold text-royal">Kỳ Tháng 12</div>
+            <div class="mt-2 text-xl font-extrabold text-navy">Hạn 15/10</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Cơ Cấu Chi Phí Trọn Gói & Lộ Trình Thanh Toán 3 Đợt -->
+  <section id="chi-phi" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-royal text-xs font-bold uppercase tracking-wider">3. Cơ Cấu Chi Phí</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-navy">Chi Phí Trọn Gói &amp; Thanh Toán 3 Đợt</h2>
+        </div>
+        <div class="rounded-2xl bg-navy text-white px-6 py-4 shadow-md">
+          <div class="text-xs uppercase tracking-wider text-amber-300 font-semibold">Tổng chi phí trọn gói D4-1</div>
+          <div class="text-2xl sm:text-3xl font-extrabold">216.000.000 VNĐ</div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="rounded-2xl border border-emerald-200 bg-emerald-50/40 p-6 sm:p-8">
+          <h3 class="text-lg font-bold text-emerald-900 mb-4 flex items-center gap-2">
+            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+            <span>Hạng mục ĐÃ BAO GỒM trong 216.000.000 VNĐ</span>
+          </h3>
+          <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+            <li class="flex gap-2.5"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Học phí 06 tháng học tiếng Hàn theo Invoice Đại học Daeduk.</span></li>
+            <li class="flex gap-2.5"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Ký túc xá 90 ngày (đã gồm ăn sáng &amp; ăn tối hàng ngày).</span></li>
+            <li class="flex gap-2.5"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Vé máy bay một chiều từ Việt Nam sang Hàn Quốc.</span></li>
+            <li class="flex gap-2.5"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Xử lý hồ sơ, dịch thuật, công chứng, hợp pháp hóa lãnh sự.</span></li>
+            <li class="flex gap-2.5"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Đưa đón 2 chiều tại sân bay Việt Nam và Hàn Quốc.</span></li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl border border-amber-200 bg-amber-50/50 p-6 sm:p-8">
+          <h3 class="text-lg font-bold text-amber-950 mb-4 flex items-center gap-2">
+            <i class="fa-solid fa-circle-info text-amber-600"></i>
+            <span>Hạng mục CHƯA BAO GỒM</span>
+          </h3>
+          <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+            <li class="flex gap-2.5"><i class="fa-solid fa-minus text-amber-600 mt-1"></i><span><strong>Sổ đóng băng tài chính K-Study:</strong> 8.000.000 KRW (~145–150 triệu VNĐ) gửi tại ngân hàng Hàn Quốc, giải tỏa lại cho sinh viên làm <strong>2 đợt</strong> sau khi sang Hàn.</span></li>
+            <li class="flex gap-2.5"><i class="fa-solid fa-minus text-amber-600 mt-1"></i><span>Lệ phí thi chứng chỉ tiếng Hàn (Sejong hoặc TOPIK).</span></li>
+            <li class="flex gap-2.5"><i class="fa-solid fa-minus text-amber-600 mt-1"></i><span>Chi phí sinh hoạt cá nhân phát sinh sau khi nhập học thành công.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bảng lộ trình thanh toán 3 đợt -->
+      <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+        <table class="w-full text-left border-collapse text-sm sm:text-base">
+          <thead>
+            <tr class="bg-navy text-white">
+              <th class="py-4 px-6 font-bold">Đợt thanh toán</th>
+              <th class="py-4 px-6 font-bold">Thời điểm nộp</th>
+              <th class="py-4 px-6 font-bold">Số tiền nộp / Hạng mục</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 bg-white">
+            <tr>
+              <td class="py-4 px-6 font-bold text-navy">Đợt 1</td>
+              <td class="py-4 px-6 text-slate-700">Trong vòng 01 ngày kể từ khi gửi hồ sơ về Fastgo</td>
+              <td class="py-4 px-6 font-semibold text-amber-700">10.000.000 VNĐ</td>
+            </tr>
+            <tr class="bg-slate-50/60">
+              <td class="py-4 px-6 font-bold text-navy">Đợt 2</td>
+              <td class="py-4 px-6 text-slate-700">Khi có thông báo trúng tuyển &amp; Invoice từ Đại học Daeduk</td>
+              <td class="py-4 px-6 text-slate-800">Đóng tiền trực tiếp theo số tiền trên Invoice sang tài khoản trường Hàn Quốc</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-6 font-bold text-navy">Đợt 3</td>
+              <td class="py-4 px-6 text-slate-700">Trong vòng 05 ngày làm việc sau khi có kết quả đỗ Code/Thư mời Visa</td>
+              <td class="py-4 px-6 text-slate-800">Nộp hoàn thiện nốt số tiền còn lại trong tổng gói 216.000.000 VNĐ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Chính Sách Hoa Hồng & Máy Tính Nhẩm Tương Tác -->
+  <section id="hoa-hong" class="py-16 lg:py-24 bg-surface border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div class="max-w-3xl">
+        <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider">4. Hoa Hồng &amp; Học Bổng</span>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-navy">Chính Sách Hoa Hồng Đối Tác &amp; Thưởng TOPIK 1</h2>
+        <p class="mt-3 text-slate-600">Đã tính trọn gói trong chi phí 216.000.000 VNĐ. Thưởng thêm <strong>5.000.000 VNĐ / HV</strong> có chứng chỉ <strong>TOPIK 1 trở lên</strong>.</p>
+      </div>
+
+      <!-- 3 Gói Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col">
+          <div class="text-sm font-bold text-royal uppercase">Gói Nguồn</div>
+          <div class="mt-2 text-3xl font-extrabold text-navy">46.000.000 <span class="text-sm font-semibold text-slate-500">VNĐ/HV</span></div>
+          <p class="mt-3 text-sm text-slate-600 flex-1">Đối tác đảm nhận khâu Tuyển sinh học viên (tìm kiếm, tư vấn, chuyển giao nguồn).</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border-2 border-royal p-6 shadow-md flex flex-col">
+          <div class="text-sm font-bold text-royal uppercase">Gói Tiêu Chuẩn</div>
+          <div class="mt-2 text-3xl font-extrabold text-navy">56.000.000 <span class="text-sm font-semibold text-slate-500">VNĐ/HV</span></div>
+          <p class="mt-3 text-sm text-slate-600 flex-1">Đối tác đảm nhận Tuyển sinh + Đào tạo tiếng Hàn cơ bản cho học viên.</p>
+        </div>
+
+        <div class="bg-navy text-white rounded-2xl border border-navy p-6 shadow-lg flex flex-col">
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-bold text-amber-400 uppercase">Gói Chuyên Nghiệp</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-amber-500 text-navy text-xs font-bold">Cao nhất</span>
+          </div>
+          <div class="mt-2 text-3xl font-extrabold">66.000.000 <span class="text-sm font-semibold text-amber-300">VNĐ/HV</span></div>
+          <p class="mt-3 text-sm text-slate-200 flex-1">Tuyển sinh + Đào tạo tiếng Hàn + Xử lý trọn gói hoàn thiện hồ sơ.</p>
+        </div>
+      </div>
+
+      <!-- Bảng đối chiếu -->
+      <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+        <table class="w-full text-left border-collapse text-sm sm:text-base">
+          <thead>
+            <tr class="bg-navy text-white">
+              <th class="py-4 px-6 font-bold">Gói Hợp Tác Dịch Vụ</th>
+              <th class="py-4 px-6 font-bold">Phân Công Trách Nhiệm Công Việc</th>
+              <th class="py-4 px-6 font-bold">Mức Hoa Hồng Cho Đối Tác</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 bg-white">
+            <tr>
+              <td class="py-4 px-6 font-bold text-navy">Gói Nguồn</td>
+              <td class="py-4 px-6 text-slate-700">Tìm kiếm, tư vấn và chuyển giao nguồn học viên cho Fastgo</td>
+              <td class="py-4 px-6 font-bold text-royal">46.000.000 VNĐ / học viên</td>
+            </tr>
+            <tr class="bg-slate-50/60">
+              <td class="py-4 px-6 font-bold text-navy">Gói Tiêu Chuẩn</td>
+              <td class="py-4 px-6 text-slate-700">Tuyển sinh &amp; Đào tạo tiếng Hàn cơ bản cho học viên</td>
+              <td class="py-4 px-6 font-bold text-royal">56.000.000 VNĐ / học viên</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-6 font-bold text-navy">Gói Chuyên Nghiệp</td>
+              <td class="py-4 px-6 text-slate-700">Tuyển sinh + Đào tạo tiếng Hàn + Xử lý hoàn thiện hồ sơ</td>
+              <td class="py-4 px-6 font-bold text-amber-700">66.000.000 VNĐ / học viên</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Bảng tính nhẩm hoa hồng tương tác -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+          <div>
+            <h3 class="text-xl font-bold text-navy flex items-center gap-2">
+              <i class="fa-solid fa-calculator text-amber-600"></i>
+              <span>Bảng Tính Nhẩm Hoa Hồng Dự Kiến</span>
+            </h3>
+            <p class="text-sm text-slate-600 mt-1">Chọn gói hợp tác, số lượng học viên và số học viên có TOPIK 1 trở lên.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div>
+            <label for="calcPackage" class="block text-sm font-semibold text-navy mb-2">Gói hợp tác dịch vụ</label>
+            <select id="calcPackage" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm sm:text-base font-medium text-navy focus:outline-none focus:ring-2 focus:ring-royal">
+              <option value="46000000">Gói Nguồn (46.000.000 VNĐ/HV)</option>
+              <option value="56000000">Gói Tiêu Chuẩn (56.000.000 VNĐ/HV)</option>
+              <option value="66000000" selected>Gói Chuyên Nghiệp (66.000.000 VNĐ/HV)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="calcStudents" class="block text-sm font-semibold text-navy mb-2">Số lượng học viên</label>
+            <input id="calcStudents" type="number" min="1" max="1000" value="10" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm sm:text-base font-medium text-navy focus:outline-none focus:ring-2 focus:ring-royal" />
+          </div>
+
+          <div>
+            <label for="calcTopik" class="block text-sm font-semibold text-navy mb-2">Số HV có TOPIK 1 trở lên (+5M/HV)</label>
+            <input id="calcTopik" type="number" min="0" max="1000" value="4" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm sm:text-base font-medium text-navy focus:outline-none focus:ring-2 focus:ring-royal" />
+          </div>
+        </div>
+
+        <p id="calcWarning" class="hidden mt-3 text-sm text-amber-700 font-medium">
+          Số học viên có TOPIK 1 đã được tự động giới hạn không vượt quá tổng số học viên.
+        </p>
+
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-slate-200">
+          <div class="p-4 rounded-xl bg-slate-50">
+            <div class="text-xs font-semibold text-slate-500 uppercase">Hoa hồng gói cơ bản</div>
+            <div id="calcBaseTotal" class="mt-1 text-xl font-extrabold text-navy">660.000.000 VNĐ</div>
+          </div>
+          <div class="p-4 rounded-xl bg-amber-50">
+            <div class="text-xs font-semibold text-amber-800 uppercase">Thưởng TOPIK 1 bổ sung</div>
+            <div id="calcBonusTotal" class="mt-1 text-xl font-extrabold text-amber-700">20.000.000 VNĐ</div>
+          </div>
+          <div class="p-4 rounded-xl bg-navy text-white">
+            <div class="text-xs font-semibold text-amber-300 uppercase">Tổng hoa hồng dự kiến</div>
+            <div id="calcGrandTotal" class="mt-1 text-2xl font-extrabold">680.000.000 VNĐ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Bảo Hộ Tài Chính & Đền Bù Trượt Visa -->
+  <section id="bao-ho" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="max-w-3xl">
+        <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-royal text-xs font-bold uppercase tracking-wider">5. Bảo Hộ Tài Chính</span>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-navy">Cam Kết Hoàn Phí 100% &amp; Đền Bù Trượt Visa D4-1</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-slate-200 bg-surface p-6">
+          <div class="text-sm font-bold text-royal uppercase">Hoàn phí trọn gói</div>
+          <div class="mt-2 text-3xl font-extrabold text-navy">100%</div>
+          <p class="mt-2 text-sm text-slate-600">Hoàn trả toàn bộ chi phí đã thu của Quý Đối tác và học sinh nếu không đỗ visa D4-1, không giữ phí dịch vụ.</p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-surface p-6">
+          <div class="text-sm font-bold text-amber-700 uppercase">Đền bù trực tiếp đối tác</div>
+          <div class="mt-2 text-2xl font-extrabold text-navy">10M / 15M <span class="text-sm font-semibold text-slate-500">VNĐ</span></div>
+          <p class="mt-2 text-sm text-slate-600"><strong>10.000.000 VNĐ</strong> (học viên thường) hoặc <strong>15.000.000 VNĐ</strong> (có TOPIK 1) / HV trượt visa.</p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-surface p-6">
+          <div class="text-sm font-bold text-navy uppercase">Thời hạn giải ngân</div>
+          <div class="mt-2 text-3xl font-extrabold text-navy">≤ 02 tháng</div>
+          <p class="mt-2 text-sm text-slate-600">Kể từ ngày Cục Quản lý xuất nhập cảnh Hàn Quốc hoặc Lãnh sự quán có thông báo trượt visa.</p>
+        </div>
+      </div>
+
+      <!-- Accordion 4 điều kiện loại trừ -->
+      <div class="rounded-2xl border border-slate-200 overflow-hidden bg-white">
+        <button id="exclusionToggle" type="button" aria-expanded="true" class="w-full flex items-center justify-between px-6 py-4 bg-slate-50 hover:bg-slate-100 text-left transition">
+          <span class="font-bold text-navy text-base sm:text-lg flex items-center gap-2.5">
+            <i class="fa-solid fa-triangle-exclamation text-amber-600"></i>
+            <span>4 Điều Kiện Loại Trừ Tiền Đền Bù Bổ Sung (Chỉ hoàn 100% phí đã thu)</span>
+          </span>
+          <i id="exclusionIcon" class="fa-solid fa-chevron-up text-navy transition-transform"></i>
+        </button>
+        <div id="exclusionPanel" class="px-6 py-5 divide-y divide-slate-100 text-sm sm:text-base text-slate-700">
+          <div class="py-3 flex gap-3"><span class="font-bold text-amber-700">01.</span><span>Học sinh từ <strong>22 tuổi trở lên</strong> tại thời điểm nộp hồ sơ.</span></div>
+          <div class="py-3 flex gap-3"><span class="font-bold text-amber-700">02.</span><span>Học sinh từng trượt visa quá 01 lần thuộc các loại visa khác nhau (<strong>Đặc biệt: loại trừ tuyệt đối lỗi làm giả giấy tờ</strong>).</span></div>
+          <div class="py-3 flex gap-3"><span class="font-bold text-amber-700">03.</span><span>Học sinh có thân nhân (bố, mẹ, anh, chị, em ruột) đang cư trú bất hợp pháp tại Hàn Quốc.</span></div>
+          <div class="py-3 flex gap-3"><span class="font-bold text-amber-700">04.</span><span>Hồ sơ bị Đại sứ quán hoặc Lãnh sự quán gọi phỏng vấn trực tiếp.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Quy Trình 6 Bước (Interactive Stepper/Tabs) & 4 Cam Kết 15 Năm -->
+  <section id="quy-trinh" class="py-16 lg:py-24 bg-surface border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+      <div>
+        <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider">6. Quy Trình Phối Hợp</span>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-navy">Quy Trình Tuyển Sinh 6 Bước Khép Kín</h2>
+      </div>
+
+      <!-- Interactive Stepper Tabs -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 mb-6" role="tablist">
+          <button type="button" data-step="0" class="step-tab px-3 py-3 rounded-xl text-xs sm:text-sm font-bold bg-navy text-white transition">Bước 1</button>
+          <button type="button" data-step="1" class="step-tab px-3 py-3 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-navy hover:bg-slate-200 transition">Bước 2</button>
+          <button type="button" data-step="2" class="step-tab px-3 py-3 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-navy hover:bg-slate-200 transition">Bước 3</button>
+          <button type="button" data-step="3" class="step-tab px-3 py-3 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-navy hover:bg-slate-200 transition">Bước 4</button>
+          <button type="button" data-step="4" class="step-tab px-3 py-3 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-navy hover:bg-slate-200 transition">Bước 5</button>
+          <button type="button" data-step="5" class="step-tab px-3 py-3 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-navy hover:bg-slate-200 transition">Bước 6</button>
+        </div>
+
+        <div id="stepDetail" class="rounded-xl bg-slate-50 border border-slate-200 p-6">
+          <div class="text-xs font-extrabold text-amber-600 uppercase">Bước 1 / 6</div>
+          <h3 class="mt-1 text-xl font-bold text-navy">Tiếp nhận hồ sơ</h3>
+          <p class="mt-2 text-slate-700 leading-relaxed">Đối tác thu thập học bạ, bằng tốt nghiệp THPT, CCCD và sơ yếu lý lịch; kiểm tra điều kiện GPA &gt; 6.5 và số buổi nghỉ &lt; 10 buổi.</p>
+        </div>
+      </div>
+
+      <!-- 4 Cam kết đồng hành 15 năm -->
+      <div>
+        <h3 class="text-xl sm:text-2xl font-bold text-navy mb-5">4 Cam Kết Đồng Hành 15 Năm Của Fastgo</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-navy text-amber-400 flex items-center justify-center mb-4"><i class="fa-solid fa-passport"></i></div>
+            <h4 class="font-bold text-navy">Chuyển đổi Visa D2-1</h4>
+            <p class="mt-2 text-sm text-slate-600">Hỗ trợ 100% thủ tục sau 6 tháng, có phương án hỗ trợ riêng cho học viên tiếng Hàn hạn chế.</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-navy text-amber-400 flex items-center justify-center mb-4"><i class="fa-solid fa-coins"></i></div>
+            <h4 class="font-bold text-navy">Thu nhập thực tập</h4>
+            <p class="mt-2 text-sm text-slate-600">Đảm bảo thực tập tại doanh nghiệp uy tín với mức lương 40–50 triệu VNĐ/tháng suốt 3 năm.</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-navy text-amber-400 flex items-center justify-center mb-4"><i class="fa-solid fa-earth-asia"></i></div>
+            <h4 class="font-bold text-navy">Đồng hành 15 năm</h4>
+            <p class="mt-2 text-sm text-slate-600">Văn phòng Fastgo tại Hàn Quốc hỗ trợ gia hạn visa, chuyển D10/E7, pháp lý và đời sống.</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-navy text-amber-400 flex items-center justify-center mb-4"><i class="fa-solid fa-file-signature"></i></div>
+            <h4 class="font-bold text-navy">Bảo hộ hợp đồng</h4>
+            <p class="mt-2 text-sm text-slate-600">Hợp đồng có tư cách pháp nhân đầy đủ, cam kết thực thi hoa hồng và đền bù tài chính.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Form Đăng Ký Hợp Tác Đối Tác -->
+  <section id="dang-ky" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-navy text-white p-8 sm:p-12 shadow-xl">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-amber-300 text-xs font-bold uppercase tracking-wider">Đăng Ký Hợp Tác</span>
+          <h2 class="mt-3 text-2xl sm:text-4xl font-extrabold">Nhận Hợp Đồng &amp; Tư Vấn Đối Tác</h2>
+          <p class="mt-2 text-slate-300 text-sm sm:text-base">Để lại thông tin đơn vị, đội ngũ Fastgo sẽ gửi bộ hồ sơ hợp tác và tư vấn chi tiết trong thời gian sớm nhất.</p>
+        </div>
+
+        <form id="partnerForm" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="orgName" class="block text-sm font-medium text-slate-200 mb-1.5">Tên đơn vị / Trung tâm *</label>
+            <input id="orgName" name="orgName" type="text" required placeholder="VD: Công ty / Trung tâm Du học..." class="w-full rounded-xl bg-white text-navy px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
+          </div>
+          <div>
+            <label for="contactName" class="block text-sm font-medium text-slate-200 mb-1.5">Người liên hệ *</label>
+            <input id="contactName" name="contactName" type="text" required placeholder="Họ và tên" class="w-full rounded-xl bg-white text-navy px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
+          </div>
+          <div>
+            <label for="phone" class="block text-sm font-medium text-slate-200 mb-1.5">Số điện thoại / Zalo *</label>
+            <input id="phone" name="phone" type="tel" required placeholder="09xx xxx xxx" class="w-full rounded-xl bg-white text-navy px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
+          </div>
+          <div>
+            <label for="packageChoice" class="block text-sm font-medium text-slate-200 mb-1.5">Gói hợp tác quan tâm</label>
+            <select id="packageChoice" name="packageChoice" class="w-full rounded-xl bg-white text-navy px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400">
+              <option value="Gói Chuyên Nghiệp (66M)">Gói Chuyên Nghiệp (66.000.000 VNĐ/HV)</option>
+              <option value="Gói Tiêu Chuẩn (56M)">Gói Tiêu Chuẩn (56.000.000 VNĐ/HV)</option>
+              <option value="Gói Nguồn (46M)">Gói Nguồn (46.000.000 VNĐ/HV)</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label for="note" class="block text-sm font-medium text-slate-200 mb-1.5">Ghi chú / Số lượng học viên dự kiến</label>
+            <textarea id="note" name="note" rows="3" placeholder="VD: Quan tâm kỳ tháng 6, dự kiến 15 học viên..." class="w-full rounded-xl bg-white text-navy px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"></textarea>
+          </div>
+          <div class="sm:col-span-2 pt-2">
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-navy font-extrabold text-base transition shadow-lg">
+              Gửi Yêu Cầu Hợp Tác
+            </button>
+          </div>
+        </form>
+
+        <div id="formSuccess" class="hidden mt-6 rounded-2xl bg-emerald-500/20 border border-emerald-400/50 p-5 text-emerald-100">
+          <div class="font-bold text-lg flex items-center gap-2">
+            <i class="fa-solid fa-circle-check text-emerald-300"></i>
+            <span>Đăng ký hợp tác đã được ghi nhận!</span>
+          </div>
+          <p id="formSuccessText" class="mt-1 text-sm text-emerald-50"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Fastgo -->
+  <footer class="bg-navy text-slate-300 border-t border-white/10 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div>
+        <div class="text-white font-extrabold text-lg">Công Ty Cổ Phần Du Học Fastgo</div>
+        <p class="text-sm text-slate-400 mt-1">Chương trình Du học Tiếng Liên kết Thực tập (Visa D4-1) — Đại học Daeduk, Hàn Quốc.</p>
+      </div>
+      <div class="text-sm text-slate-400">
+        © <span id="yearNow"></span> Fastgo. Tài liệu đề xuất hợp tác B2B.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Commission calculator
+    const calcPackage = document.getElementById('calcPackage');
+    const calcStudents = document.getElementById('calcStudents');
+    const calcTopik = document.getElementById('calcTopik');
+    const calcWarning = document.getElementById('calcWarning');
+    const calcBaseTotal = document.getElementById('calcBaseTotal');
+    const calcBonusTotal = document.getElementById('calcBonusTotal');
+    const calcGrandTotal = document.getElementById('calcGrandTotal');
+
+    const formatVND = (num) => new Intl.NumberFormat('vi-VN').format(num) + ' VNĐ';
+
+    function updateCalculator() {
+      const rate = Number(calcPackage.value) || 0;
+      const students = Math.max(1, Number(calcStudents.value) || 1);
+      let topik = Math.max(0, Number(calcTopik.value) || 0);
+      if (topik > students) {
+        topik = students;
+        calcWarning.classList.remove('hidden');
+      } else {
+        calcWarning.classList.add('hidden');
+      }
+      const base = rate * students;
+      const bonus = topik * 5000000;
+      calcBaseTotal.textContent = formatVND(base);
+      calcBonusTotal.textContent = formatVND(bonus);
+      calcGrandTotal.textContent = formatVND(base + bonus);
+    }
+
+    [calcPackage, calcStudents, calcTopik].forEach((el) => el.addEventListener('input', updateCalculator));
+    updateCalculator();
+
+    // Exclusion accordion
+    const exclusionToggle = document.getElementById('exclusionToggle');
+    const exclusionPanel = document.getElementById('exclusionPanel');
+    const exclusionIcon = document.getElementById('exclusionIcon');
+    exclusionToggle.addEventListener('click', () => {
+      const isOpen = !exclusionPanel.classList.contains('hidden');
+      exclusionPanel.classList.toggle('hidden', isOpen);
+      exclusionToggle.setAttribute('aria-expanded', String(!isOpen));
+      exclusionIcon.classList.toggle('fa-chevron-up', !isOpen);
+      exclusionIcon.classList.toggle('fa-chevron-down', isOpen);
+    });
+
+    // 6-step interactive stepper
+    const steps = [
+      { title: 'Bước 1: Tiếp nhận hồ sơ', desc: 'Đối tác thu thập học bạ, bằng tốt nghiệp THPT, CCCD và sơ yếu lý lịch; kiểm tra điều kiện GPA > 6.5 và số buổi nghỉ < 10 buổi.' },
+      { title: 'Bước 2: Nộp hồ sơ & Phí Đợt 1', desc: 'Chuyển giao hồ sơ về Fastgo và hoàn tất khoản phí Đợt 1 (10.000.000 VNĐ) trong vòng 24 giờ.' },
+      { title: 'Bước 3: Đào tạo & Phỏng vấn Online', desc: 'Học sinh học tiếng Hàn và tham gia buổi phỏng vấn Online song song với đại diện Trường Đại học Daeduk và Doanh nghiệp Hàn Quốc.' },
+      { title: 'Bước 4: Nhận Invoice & Nộp học phí sang Hàn', desc: 'Khi có thông báo trúng tuyển, Fastgo gửi Invoice chính thức. Học sinh nộp tiền học phí đợt 2 trực tiếp sang tài khoản ngân hàng của Đại học Daeduk.' },
+      { title: 'Bước 5: Xin Mã Code Visa & Ký Hợp Đồng Thực Tập', desc: 'Fastgo nộp hồ sơ xin mã code visa D4-1 tại Cục Xuất nhập cảnh Hàn Quốc. Khi đỗ code visa, học sinh thanh toán phí Đợt 3 và ký thỏa thuận thực tập hưởng lương trước khi bay.' },
+      { title: 'Bước 6: Xuất cảnh & Nhập học', desc: 'Fastgo hỗ trợ đặt vé máy bay, đón học sinh tại sân bay Hàn Quốc, bố trí ký túc xá và bàn giao học sinh cho Đại học Daeduk.' },
+    ];
+
+    const stepTabs = document.querySelectorAll('.step-tab');
+    const stepDetail = document.getElementById('stepDetail');
+
+    stepTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const idx = Number(tab.dataset.step);
+        stepTabs.forEach((t) => {
+          t.classList.remove('bg-navy', 'text-white');
+          t.classList.add('bg-slate-100', 'text-navy');
+        });
+        tab.classList.remove('bg-slate-100', 'text-navy');
+        tab.classList.add('bg-navy', 'text-white');
+
+        const s = steps[idx];
+        stepDetail.innerHTML = `
+          <div class="text-xs font-extrabold text-amber-600 uppercase">Bước ${idx + 1} / 6</div>
+          <h3 class="mt-1 text-xl font-bold text-navy">${s.title}</h3>
+          <p class="mt-2 text-slate-700 leading-relaxed">${s.desc}</p>
+        `;
+      });
+    });
+
+    // Partner form confirmation
+    const partnerForm = document.getElementById('partnerForm');
+    const formSuccess = document.getElementById('formSuccess');
+    const formSuccessText = document.getElementById('formSuccessText');
+
+    partnerForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const org = document.getElementById('orgName').value.trim();
+      const person = document.getElementById('contactName').value.trim();
+      const pkg = document.getElementById('packageChoice').value;
+      formSuccessText.textContent = `Cảm ơn ${person} (${org}) đã quan tâm ${pkg}. Fastgo sẽ liên hệ gửi bộ hợp đồng & tư vấn sớm nhất.`;
+      formSuccess.classList.remove('hidden');
+      partnerForm.reset();
+    });
+
+    document.getElementById('yearNow').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
