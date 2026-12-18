@@ -1574,19 +1574,19 @@
       });
 
       // // Partner form confirmation
-      // const partnerForm = document.getElementById("partnerForm");
-      // const formSuccess = document.getElementById("formSuccess");
-      // const formSuccessText = document.getElementById("formSuccessText");
+      const partnerForm = document.getElementById("partnerForm");
+      const formSuccess = document.getElementById("formSuccess");
+      const formSuccessText = document.getElementById("formSuccessText");
 
-      // partnerForm.addEventListener("submit", (e) => {
-      //   e.preventDefault();
-      //   const org = document.getElementById("orgName").value.trim();
-      //   const person = document.getElementById("contactName").value.trim();
-      //   const pkg = document.getElementById("packageChoice").value;
-      //   formSuccessText.textContent = `Cảm ơn ${person} (${org}) đã quan tâm ${pkg}. Fastgo sẽ liên hệ gửi bộ hợp đồng & tư vấn sớm nhất.`;
-      //   formSuccess.classList.remove("hidden");
-      //   partnerForm.reset();
-      // });
+      partnerForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const org = document.getElementById("orgName").value.trim();
+        const person = document.getElementById("contactName").value.trim();
+        const pkg = document.getElementById("packageChoice").value;
+        formSuccessText.textContent = `Cảm ơn ${person} (${org}) đã quan tâm ${pkg}. Fastgo sẽ liên hệ gửi bộ hợp đồng & tư vấn sớm nhất.`;
+        formSuccess.classList.remove("hidden");
+        partnerForm.reset();
+      });
 
       document.getElementById("yearNow").textContent = new Date().getFullYear();
     </script>
